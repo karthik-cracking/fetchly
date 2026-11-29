@@ -133,8 +133,8 @@ pub fn open_browser(browser: &str) -> Result<(), String> {
     launch(browser, None).map_err(|e| format!("Could not start the browser: {e}"))
 }
 
-/// Fetchly's extension / releases page (replace with Chrome Web Store URL once published).
-pub const EXTENSION_STORE_URL: &str = "https://github.com/karthik-cracking/fetchly/releases/latest";
+/// Fetchly's Chrome Web Store listing.
+pub const EXTENSION_STORE_URL: &str = "https://chromewebstore.google.com/detail/fetchly-download-manager/ejckhmcihdeollcflpomjckgihbeibge";
 
 /// Fetchly's add-on / releases page (replace with Firefox Add-ons URL once published).
 pub const FIREFOX_ADDON_URL: &str =

@@ -1740,7 +1740,7 @@ dependencies = [
 
 [[package]]
 name = "fetchly-app"
-version = "1.2.8"
+version = "1.2.9"
 dependencies = [
  "anyhow",
  "arboard",
@@ -1775,7 +1775,7 @@ dependencies = [
 
 [[package]]
 name = "fetchly-core"
-version = "1.2.8"
+version = "1.2.9"
 dependencies = [
  "anyhow",
  "arboard",
@@ -1818,7 +1818,7 @@ dependencies = [
 
 [[package]]
 name = "fetchly-engine"
-version = "1.2.8"
+version = "1.2.9"
 dependencies = [
  "aes",
  "base64 0.22.1",
@@ -1860,7 +1860,7 @@ dependencies = [
 
 [[package]]
 name = "fetchly-native-host"
-version = "1.2.8"
+version = "1.2.9"
 dependencies = [
  "serde",
  "serde_json",
@@ -1873,7 +1873,7 @@ dependencies = [
 
 [[package]]
 name = "fetchly-testserver"
-version = "1.2.8"
+version = "1.2.9"
 dependencies = [
  "aes",
  "base64 0.22.1",
@@ -1894,7 +1894,7 @@ dependencies = [
 
 [[package]]
 name = "fetchly-torrent"
-version = "1.2.8"
+version = "1.2.9"
 dependencies = [
  "anyhow",
  "bytes",
@@ -1909,7 +1909,7 @@ dependencies = [
 
 [[package]]
 name = "fetchly-video"
-version = "1.2.8"
+version = "1.2.9"
 dependencies = [
  "bytes",
  "chrono",
