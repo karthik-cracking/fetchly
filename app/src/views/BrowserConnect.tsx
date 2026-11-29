@@ -36,8 +36,8 @@ const PAGE: Record<string, string> = {
 /** Firefox-based browsers: Firefox's extension, from Firefox Add-ons. */
 const FIREFOX_FAMILY = ["firefox", "zen", "waterfox"];
 
-/** Fetchly extension / releases page until Chrome Web Store & Firefox Add-ons listings are published. */
-export const EXTENSION_STORE_URL = "https://github.com/karthik-cracking/fetchly/releases/latest";
+/** Fetchly Chrome Web Store listing and Firefox releases page. */
+export const EXTENSION_STORE_URL = "https://chromewebstore.google.com/detail/fetchly-download-manager/ejckhmcihdeollcflpomjckgihbeibge";
 export const FIREFOX_ADDON_URL = "https://github.com/karthik-cracking/fetchly/releases/latest";
 /** The store's install button as each browser labels it (Chrome's label elsewhere). */
 const ADD_LABEL: Record<string, string> = { brave: "Add to Brave", opera: "Add to Opera" };

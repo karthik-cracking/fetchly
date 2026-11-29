@@ -288,11 +288,11 @@ pub struct Capture {
 
 pub const DEFAULT_CAPTURE_EXTENSIONS: &[&str] = &[
     "3gp", "7z", "aac", "ace", "aif", "aiff", "apk", "appimage", "arj", "asf", "avi", "bin", "bz2",
-    "cab", "deb", "dmg", "exe", "flac", "flv", "gz", "gzip", "img", "iso", "lzh", "m4a", "m4v",
-    "mkv", "mov", "mp3", "mp4", "mpa", "mpe", "mpeg", "mpg", "msi", "msix", "msu", "ogg", "ogv",
-    "opus", "pdf", "pkg", "ppt", "pptx", "qt", "r00", "r01", "ra", "rar", "rm", "rmvb", "rpm",
-    "sea", "sit", "sitx", "tar", "tgz", "tif", "tiff", "torrent", "wav", "webm", "wma", "wmv",
-    "xz", "z", "zip", "zst",
+    "cab", "deb", "dmg", "exe", "fbx", "flac", "flv", "glb", "gltf", "gz", "gzip", "img", "iso",
+    "lzh", "m4a", "m4v", "mkv", "mov", "mp3", "mp4", "mpa", "mpe", "mpeg", "mpg", "msi", "msix",
+    "msu", "obj", "ogg", "ogv", "opus", "pdf", "pkg", "ppt", "pptx", "qt", "r00", "r01", "ra",
+    "rar", "rm", "rmvb", "rpm", "sea", "sit", "sitx", "stl", "tar", "tgz", "tif", "tiff", "torrent",
+    "usdz", "wav", "webm", "wma", "wmv", "xz", "z", "zip", "zst",
 ];
 
 impl Default for Capture {

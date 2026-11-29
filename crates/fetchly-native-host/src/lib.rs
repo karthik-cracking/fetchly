@@ -35,7 +35,7 @@ pub const HOST_DESCRIPTION: &str = "Prism download manager browser integration";
 /// public key embedded in `extension/manifest` (`key`), see `extension/README.md`.
 pub const CHROME_EXTENSION_ID: &str = "mmcdeiglkbfbicdjboocmhehodogilfl";
 /// Fetchly Chrome Web Store extension ID.
-pub const FETCHLY_CHROME_STORE_ID: &str = "ejckhmcndeolcfiponjckgihbeibge";
+pub const FETCHLY_CHROME_STORE_ID: &str = "ejckhmcihdeollcflpomjckgihbeibge";
 /// Fetchly unpacked local Chromium extension ID.
 pub const FETCHLY_CHROME_UNPACKED_ID: &str = "ijnaoflhjhlejpncdbajoohmknjickdp";
 /// Fetchly installed unpacked Chromium extension ID (AppData\Local\Fetchly\extension\chromium).
