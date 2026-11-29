@@ -121,7 +121,7 @@
   },
   "plugins": {
     "updater": {
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDY2RUU0OTdFODgyRDc0Q0IKUldUTGRDMklma251Wm82Z3NkUEtFcFFiQURoOEJDT3Q2N3NQZE4rQ2s4UXZyMnRyOVlxRGpmdHMK",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEFFNTlFMzZGMDdGNTk0MzEKUldReGxQVUhiK05acnJTbTFTUEdOR0t6SzcrbGxadVV5MDdVMkxkczllVFU5LzFiRlJYaEhJR2cK",
       "endpoints": [
         "https://github.com/karthik-cracking/fetchly/releases/latest/download/latest.json"
       ],
